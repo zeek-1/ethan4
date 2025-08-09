@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-image: url(../img/360_F_100689383_LyhzAVrP8ev2Sho2Rw3GA9CA1jTJF2eR.jpg);
+}
+.falling_part{
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+}
+#player{
+    position: fixed;
+    top: 100%;
+    left: 0;
+
+    height: 250px;
+    width: 200px;
+    border-radius: 20px;
+    transform: translate(-50%,-100%);
+
+    background-image: url(../img/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.egg{
+    height: 60px;
+    width: 60px;
+    position: fixed;
+    transition: linear 2s;
+    top: 0;
+    transform: translate(-0%);
+
+    background-image: url(../img/ege.webp);
+    background-size: cover;
+}
+.test{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+}
+.test1{
+    position: absolute;
+    top: 90px;
+}
